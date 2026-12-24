@@ -1,0 +1,13 @@
+torch-directml
+transformers
+faster-whisper
+sounddevice
+numpy
+scipy
+pystray
+Pillow
+pynput
+openai
+python-dotenv
+gradio
+pytest
